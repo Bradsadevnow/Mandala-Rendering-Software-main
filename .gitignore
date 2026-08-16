@@ -1,0 +1,99 @@
+# Axiom-X .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.so
+*.dll
+*.dylib
+
+# Test outputs
+tmp/
+*.log
+*.json
+evidence*.json
+
+# Runtime assets the movie scripts need (re-include from *.json / lib/)
+!mrs/packages/renderer-core/schemas/salt_map_anime_timeline.json
+!mrs/packages/renderer-core/scripts/lib/rt4d-movie.js
+
+# Docker
+.docker/
+
+# Secrets (never commit!)
+*.pem
+*.key
+*.crt
+*.env
+.env.local
+.env.production
+
+# Large files
+*.png
+*.jpg
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE specific
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Optional: keep these if you want to track
+# docs/
+# examples/
+# H test output logs
+conformance-out.txt
+test-output.txt
+
+# Training datasets (never commit)
+Anime Pictures for training/
+
